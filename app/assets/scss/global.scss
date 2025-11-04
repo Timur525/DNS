@@ -1,0 +1,59 @@
+@use "variables" as *;
+
+*,
+*:before,
+*:after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    background-color: $color-bg-primary;
+}
+
+body {
+    font-family: PT Sans, Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+ul,li {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    padding-left: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.main {
+    width: 100%;
+}
+
+.button {
+    padding: 8px 12px;
+    border-radius: $radius-small;
+    cursor: pointer;
+    border: none;
+    font-size: 14px;
+    line-height: 20px;
+    min-width: 130px;
+
+    &.primary {
+        background: linear-gradient(to right bottom, #fc8507, #fd8c0a, #fe940e, #fe9b13, #ffa218);;
+        color: #fff;
+    }
+
+    &.outline {
+        border: 1px solid $color-border;
+        background: $color-bg-secondary;
+        color: $color-text-primaty;
+    }
+}
+
+.loading {
+    font-size: 18px;
+    text-align: center;
+}
